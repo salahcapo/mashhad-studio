@@ -1,0 +1,4 @@
+android/build/
+android/*.jks
+android/assets/www/
+*.apk
